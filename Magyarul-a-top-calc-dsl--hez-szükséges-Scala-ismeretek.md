@@ -21,7 +21,8 @@ A Scala-beli trait a Java-beli interface megfelelője. A class -ok példányait 
 ## Típusok és összetett típusok
 
 ``` scala
-def line: Parser[Option[Answer]
+def number: Parser[Option[Int]
 ```
 
-A fenti példában a Parser, az Option és
+A fenti példában a Parser, az Option és az Int típusok és egymás típusparaméterei.
+Így a number nevű metódus Parser -eket ad vissza, amelyek képesek a parse -olás eredményét egy Option belsejében letárolni. Ha belekerül valami, akkor az Option -ből leszármazott Some -ot használjuk pl: Some(45). Ha nem kerül bele semmi, akkor None -val jelöljük.
